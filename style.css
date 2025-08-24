@@ -1,0 +1,262 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+* {
+  font-family: "DM Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1216px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  gap: 307px;
+  color: #141414;
+  font-size: 14px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo {
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 132px 0 32px 0;
+  background: #a1c487;
+}
+
+.hero-body {
+  display: flex;
+  justify-content: space-between;
+}
+
+.hero-title {
+  color: #ffff;
+  font-size: 64px;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 75px;
+  letter-spacing: -4%;
+  max-width: 672px;
+  margin-bottom: 16px;
+}
+
+.hero-title span {
+  color: #eaf7e5;
+  font-style: italic;
+}
+
+.hero-subtitle {
+  color: #ffff;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: -4%;
+  max-width: 491px;
+  margin-bottom: 32px;
+}
+
+.btn {
+  transform: rotate(-14deg);
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  font-weight: 500;
+  color: #fc8a11;
+  text-transform: uppercase;
+  cursor: pointer;
+  background: #faf3e7;
+  width: 132px;
+  height: 132px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.hero-reviews img {
+  border: 2px solid #ffff;
+  border-radius: 50%;
+  margin-right: -26px;
+}
+
+.hero-reviews-box {
+  font-size: 24px;
+  font-weight: 500;
+  width: 70px;
+  height: 70px;
+  background: #ffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.hero-reviews-box span {
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.hero-reviews {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+.hero-tags {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-tags-btns {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  max-width: 278px;
+  gap: 8px;
+}
+
+.hero-tags-btn {
+  padding: 12px 32px;
+  background: transparent;
+  border: 1px solid #f9f7f4;
+  border-radius: 100px;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 14px;
+  letter-spacing: -4%;
+  color: #f9f7f4;
+}
+
+#organic {
+  background: #f9f7f4;
+  color: #141414;
+}
+
+.basket {
+  padding: 124px 0;
+  color: #141414;
+  display: flex;
+  justify-content: space-between;
+}
+
+.basket-title {
+  font-size: 48px;
+  font-weight: 500;
+  text-transform: uppercase;
+  max-width: 614px;
+  letter-spacing: -4%;
+}
+
+.basket-text {
+  margin-top: 40px;
+  display: flex;
+  gap: 40px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: -4%;
+}
+
+.contact {
+  justify-content: space-between;
+  display: flex;
+}
+
+.contact-title {
+  margin-top: 98px;
+  font-size: 24px;
+  font-weight: 500;
+  text-transform: uppercase;
+  max-width: 614px;
+  letter-spacing: -4%;
+}
+
+.contact-text {
+  gap: 40px;
+  margin-top: 40px;
+  max-width: 523px;
+  font-weight: 400;
+  letter-spacing: -4%;
+  font-size: 18px;
+}
+
+.carts {
+  padding: 124px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.carts-title {
+  text-transform: uppercase;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 44px;
+  letter-spacing: -4%;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.carts-subtitle {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: -4%;
+  text-align: center;
+  max-width: 562px;
+  margin-bottom: 40px;
+}
+
+.carts-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.carts-column {
+  background: #eaf7e5;
+  padding: 64px 34px 24px 34px;
+  border-radius: 20px;
+}
+
+.carts-column-title {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: -4%;
+}
+
+.carts-column-category {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: -2%;
+}
